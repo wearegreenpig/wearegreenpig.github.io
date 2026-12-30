@@ -137,8 +137,8 @@ def main():
             alt = (f'<link rel="alternate" hreflang="ko" href="{BASE}{"" if name == "index.html" else name}">\n' if en else
                    f'<link rel="alternate" hreflang="en" href="{BASE}en/{"" if name == "index.html" else name}">\n')
         meta = ("<!-- 공통 머리말 -->\n"
-                f'<link rel="icon" href="{up}favicon.png" type="image/png">\n'
-                f'<link rel="apple-touch-icon" href="{up}apple-touch-icon.png">\n'
+                f'<link rel="icon" href="{up}favicon.png?2" type="image/png" sizes="256x256">\n'
+                f'<link rel="apple-touch-icon" sizes="180x180" href="{up}apple-touch-icon.png?2">\n'
                 f'<link rel="author" href="{up}humans.txt">\n'
                 f'<script src="{up}random.js" defer></script>\n'
                 # 로고를 눌러 고른 밤낮을 페이지가 그려지기 전에 적용 (theme.js)
